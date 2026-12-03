@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "0.2.0",
+      "base": "26.43.0 (6941)",
+      "date": "2026-12-03",
+      "kind": "major",
+      "changes": {
+        "ru": [
+          "Перенос на новую версию MAX 26.43.0 (6941)",
+          "Добавлена возможность записи звонков (автозапись и кнопка в звонке)",
+          "Добавлена история редактирований сообщений в «Подробнее»",
+          "Больше оптимизации и плавности интерфейса",
+          "Исправлены баги (возврат чатов после «Удалить у себя», блюр нижнего бара и Reply, DevMenu, повторные диплинки, локализации)"
+        ],
+        "en": [
+          "Ported to MAX 26.43.0 (6941)",
+          "Added call recording (auto-record and in-call record button)",
+          "Added message edit history in Details",
+          "More performance optimizations and smoother UI",
+          "Bug fixes (reappearing chats after \"Delete for me\", bottom bar & Reply blur, DevMenu, repeated deeplinks, localizations)"
+        ]
+      }
+    },
+    {
       "version": "0.1.9",
       "base": "26.42.0 (6936)",
       "date": "2026-11-26",

@@ -1101,7 +1101,7 @@
       updates = res[2];
       kb = res[3];
       legal = res[4];
-      if (!config) config = { appName: "like Max", modVersion: "0.1.9", originalVersion: "26.42.0 (6936)", androidVersion: "9~17", features: [] };
+      if (!config) config = { appName: "like Max", modVersion: "0.2.0", originalVersion: "26.43.0 (6941)", androidVersion: "9~17", features: [] };
       var sw = document.querySelectorAll("[data-lang-btn]");
       for (var i = 0; i < sw.length; i++) {
         sw[i].setAttribute("aria-pressed", sw[i].getAttribute("data-lang-btn") === lang ? "true" : "false");
